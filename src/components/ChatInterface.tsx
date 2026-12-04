@@ -42,8 +42,8 @@ interface ChatMessage {
 const STARTER_QUESTIONS = [
   '輔大資管有哪些核心特色與優勢？',
   '資管系跟資工系、企管系有什麼差別？',
-  '高中沒寫過程式，或是社會組出身可以念輔大資管嗎？',
-  '大四產業實習是怎麼進行的？有哪些合作企業？',
+  '高中沒寫過程式，非專科背景可以念輔大資管嗎？',
+  '大四產業實習是怎麼進行的？有哪些合作企業與工作內容？',
 ];
 
 function createWelcomeMessage(items: KnowledgeItem[]): ChatMessage {
